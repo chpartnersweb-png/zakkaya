@@ -109,7 +109,6 @@ a:focus-visible,button:focus-visible { outline:3px solid #174ed5; outline-offset
 .feature-heading-wrap h2 span { display:block; width:fit-content; -webkit-text-stroke:10px white; paint-order:stroke fill; filter:drop-shadow(3px 3px 0 var(--ink)); }
 .feature-heading-wrap h2 span:first-child { font-size:1.25em; }
 .feature-copy { padding:28px; border:2px solid var(--ink); border-radius:22px; box-shadow:5px 5px 0 var(--ink); background:white; }
-.featured .feature-copy { margin-top:24px; }
 .feature-badge { display:inline-block; color:var(--rose); font-size:15px; font-weight:900; border-bottom:5px solid var(--yellow); margin-bottom:15px; line-height:1.8; }
 .feature-copy p { font-size:1rem; line-height:2; }
 .feature-assortment { margin-bottom:24px; padding-top:20px; border-top:2px dashed var(--ink); }
@@ -128,6 +127,13 @@ a:focus-visible,button:focus-visible { outline:3px solid #174ed5; outline-offset
 .mellojoy-description { margin-block:18px 24px; max-width:34em; font-size:1rem; }
 .feature-photo-full { width:100%; max-width:440px; padding:11px; justify-self:center; }
 .feature-photo-full img { width:100%; }
+.handmade-heading { margin-bottom:clamp(26px,4vw,50px); }
+.handmade-heading .heading-illustration { width:min(100%,300px); }
+.handmade-layout { display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); gap:clamp(26px,4vw,56px); align-items:start; }
+.handmade-details { display:grid; gap:clamp(22px,3vw,36px); }
+.handmade-poster { max-width:none; }
+.handmade-poster .photo-zoom { inset-block:8px auto; }
+.handmade-example { max-width:clamp(180px,22vw,290px); }
 
 /* Colored service cards and event sticker */
 .services { position:relative; isolation:isolate; overflow:hidden; background:var(--paper); }
@@ -261,12 +267,20 @@ a:focus-visible,button:focus-visible { outline:3px solid #174ed5; outline-offset
   .instagram-charms { right:-90px; width:250px; }
 }
 @media (width > 900px) {
+  .handmade-heading h2 { display:flex; gap:.1em; font-size:clamp(44px,4.5vw,56px); }
+  .handmade-heading h2 span:first-child { font-size:1em; }
   .feature-split .illustrated-heading h2 { font-size:clamp(44px,4.5vw,56px); }
   .mellojoy .illustrated-heading h2 span:first-child { font-size:1.1em; }
 }
 
 @media (max-width:900px) {
   .feature-split { grid-template-columns:1fr; }
+}
+
+@media (max-width:760px) {
+  .handmade-heading,.handmade-layout { max-width:540px; margin-inline:auto; }
+  .handmade-layout { grid-template-columns:minmax(0,1fr); }
+  .handmade-example { max-width:320px; }
 }
 
 @media (max-width:700px) {
@@ -382,6 +396,8 @@ a:focus-visible,button:focus-visible { outline:3px solid #174ed5; outline-offset
 @media (max-width:520px) {
   .illustrated-heading { grid-template-columns:minmax(0,1fr); gap:4px; }
   .heading-illustration { width:min(72%,260px); justify-self:end; }
+  .handmade-heading .illustrated-heading { grid-template-columns:max-content minmax(0,1fr); gap:12px; }
+  .handmade-heading .feature-script { font-size:11px; }
 }
 
 @media (max-width:360px) {

@@ -11,37 +11,45 @@ const { handmade, original, mellojoy, photos } = featured;
 <section id="featured" class="featured section-pad" aria-labelledby="featured-title">
   <div class="checker-trim" aria-hidden="true"></div>
   <div class="container">
-    <div class="feature-split">
-      <div>
-        <p class="section-label"><span>02</span> 手作り体験</p>
-        <div class="feature-heading-wrap">
+    <div class="feature-heading-wrap handmade-heading">
+      <p class="section-label"><span>02</span> 手作り体験</p>
+      <div class="illustrated-heading">
+        <div>
           <p class="feature-script" aria-hidden="true">MAKE YOUR OWN SQUEEZE!</p>
-          <div class="illustrated-heading">
-            <h2 id="featured-title"><span>手作り</span><span>スクイーズ</span></h2>
-            <Image
-              class="decoration heading-illustration"
-              src={handmadeIllustration}
-              alt=""
-              aria-hidden="true"
-              widths={[240, 360, 640]}
-              sizes="(max-width: 400px) 65vw, (max-width: 520px) 260px, (min-width: 901px) and (max-width: 1100px) 27vw, 320px"
-              format="webp"
-              loading="lazy"
-              draggable="false"
-            />
-          </div>
+          <h2 id="featured-title"><span>手作り</span><span>スクイーズ</span></h2>
         </div>
+        <Image
+          class="decoration heading-illustration"
+          src={handmadeIllustration}
+          alt=""
+          aria-hidden="true"
+          widths={[240, 360, 640]}
+          sizes="(max-width: 520px) 45vw, (max-width: 900px) 35vw, 300px"
+          format="webp"
+          loading="lazy"
+          draggable="false"
+        />
+      </div>
+    </div>
+    <div class="handmade-layout">
+      <figure class="feature-photo-full handmade-poster">
+        <a href={handmade.poster.image.src} data-photo data-caption={handmade.poster.alt} aria-label={`${handmade.poster.alt}（画像を拡大）`}>
+          <Image src={handmade.poster.image} alt={handmade.poster.alt} widths={[400, 720, 1000, 1254]} sizes="(max-width: 580px) calc(100vw - 58px), (max-width: 760px) 520px, (max-width: 1264px) 52vw, 620px" format="webp" loading="lazy" />
+          <span class="photo-zoom" aria-hidden="true">＋</span>
+        </a>
+      </figure>
+      <div class="handmade-details">
         <div class="feature-copy">
           <span class="feature-badge">{handmade.lead}</span>
           <p>{handmade.introduction}</p>
         </div>
+        <figure class="feature-photo-full handmade-example">
+          <a href={handmade.photo.image.src} data-photo data-caption={handmade.photo.alt} aria-label={`${handmade.photo.alt}（写真を拡大）`}>
+            <Image src={handmade.photo.image} alt={handmade.photo.alt} widths={[320, 640, 900]} sizes="(max-width: 760px) 300px, (max-width: 1320px) 22vw, 290px" format="webp" loading="lazy" />
+            <span class="photo-zoom" aria-hidden="true">＋</span>
+          </a>
+        </figure>
       </div>
-      <figure class="feature-photo-full">
-        <a href={handmade.photo.image.src} data-photo data-caption={handmade.photo.alt} aria-label={`${handmade.photo.alt}（写真を拡大）`}>
-          <Image src={handmade.photo.image} alt={handmade.photo.alt} widths={[400, 720, 1100]} sizes="(max-width: 520px) 90vw, 440px" format="webp" loading="lazy" />
-          <span class="photo-zoom" aria-hidden="true">＋</span>
-        </a>
-      </figure>
     </div>
   </div>
 </section>

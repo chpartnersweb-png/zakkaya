@@ -4,7 +4,8 @@ const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 const groups = [
   '.about > .container > .section-label, .about-heading',
   '.about-copy > *',
-  '.featured .feature-split > *',
+  '.handmade-heading',
+  '.handmade-poster, .handmade-details > *',
   '.feature-intro > div',
   '.feature-assortment',
   '.feature-photo',

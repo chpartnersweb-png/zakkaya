@@ -1,5 +1,6 @@
 import colorful from '../assets/IMG_1022.JPG';
 import pastel from '../assets/IMG_1014.JPG';
+import handmadePoster from '../assets/S__4472858.jpg';
 import boxes from '../assets/IMG_1020.JPG';
 import mellojoyPhoto from '../assets/93042.jpg';
 
@@ -11,6 +12,10 @@ export const featured = {
     lead: '「好き」をぎゅっと、じぶんだけの一個に。',
     introduction: '幸町の雑貨屋では、スクイーズづくりを体験できます。「こんなのが好き！」という気持ちをかたちにして、自分だけのスクイーズを作ってみませんか？',
     photo: { image: pastel, alt: 'ピンク、水色、白、ラベンダー色の個包装のスクイーズ' },
+    poster: {
+      image: handmadePoster,
+      alt: 'オリジナルのスクイーズを作ろう！ 好きな形を選んで、パーツやラメでデコレーションできます。',
+    },
   },
   original: {
     introduction: '幸町の雑貨屋のオリジナルブランドのスクイーズです。気になる形を手に取って、ぎゅっと握ったときのやわらかな感触をお楽しみください。',
