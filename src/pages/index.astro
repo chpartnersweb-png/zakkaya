@@ -1,5 +1,6 @@
 ---
 import { Image } from 'astro:assets';
+import aboutPhoto from '../assets/IMG_1282.jpg';
 import heroCollage from '../assets/hero-dense-charms.png';
 import Decoration from '../components/Decoration.astro';
 import Icon from '../components/Icon.astro';
@@ -68,6 +69,16 @@ import '../styles/global.css';
           </div>
         </div>
       </section>
+      <div class="container about-photo">
+        <Image
+          src={aboutPhoto}
+          alt="店内の壁に並ぶ、色とりどりのチャームやDIYパーツ"
+          widths={[480, 900, 1160]}
+          sizes="(max-width: 960px) 90vw, 900px"
+          format="webp"
+          loading="lazy"
+        />
+      </div>
       <Featured />
       <section id="service" class="services section-pad" aria-labelledby="service-title">
         <Decoration class="service-charms" />
